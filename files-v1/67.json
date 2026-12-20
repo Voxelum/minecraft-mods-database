@@ -23,6 +23,7 @@
   "6704652e79f11e10924234680eb45cc3522b52e2": {"name":"New Classic Villagers.zip","domain":"resourcepacks"},
   "6704f5235ac137a4762ccb25774a83930bd74d2f": {"name":"Minecraft-Mod-Language-Modpack-Converted-1.20.1.zip","domain":"resourcepacks"},
   "67053392a5dffd4177ff1ca578940a9b31c69273": {"name":"InventoryProfilesNext-forge-1.18.2-1.10.11.jar","domain":"mods","modrinth":[{"projectId":"O7RBXm3n","versionId":"adhaWR4V"}],"curseforge":[{"projectId":495267,"fileId":5806366}],"forge":[{"modId":"inventoryprofilesnext","version":"1.10.11"}]},
+  "67057734c3bf30003c94674958ab358c7e54ca00": {"name":"","domain":"mods","curseforge":[{"projectId":1742967,"fileId":9613476}],"forge":[{"modId":"jeirewired","version":"1.3.4"}],"fabric":[{"modId":"jeirewired","version":"1.3.4"}]},
   "67068a81c5d06b7e3a662e1911fed16f9e5adf5d": {"name":"reactivemusic-1.0.3+1.21.jar","domain":"mods","modrinth":[{"projectId":"Bqnfeesx","versionId":"6E0pUCfX"}],"curseforge":[{"projectId":960382,"fileId":6132849}],"fabric":[{"modId":"reactivemusic","version":"1.0.3+1.21"}]},
   "6706c251199f1f609dbe38d9844125d717ac2793": {"name":".connector","domain":"mods"},
   "6706f4527e628daef324b6ff97f3cda21fe02a5d": {"name":"","domain":"shaderpacks"},
@@ -785,6 +786,7 @@
   "67d7f052470e8fa3e0a5e3250e5940e47ac3eb8d": {"name":"mss-1.2.5-1.21.jar","domain":"mods","modrinth":[{"projectId":"RJCLIx7k","versionId":"qdX9XnnM"}],"curseforge":[{"projectId":1040210,"fileId":5831151}]},
   "67d81df29086803bb1f0b9eaff863b19933bfb18": {"name":"craftingtweaks-fabric-1.19.2-15.1.8.jar","domain":"mods","curseforge":[{"projectId":502516,"fileId":4669916}],"fabric":[{"modId":"craftingtweaks","version":"15.1.8"}]},
   "67d81f2d642ef4c103aa66bfda89ed0c17e0bef5": {"name":"jamlib-fabric-2.0.0+26.1.x.jar","domain":"mods","modrinth":[{"projectId":"IYY9Siz8","versionId":"cV7JirtK"}],"fabric":[{"modId":"jamlib","version":"2.0.0+26.1.x"}]},
+  "67d8626bb748ac72c8f2a27ec9771d740598d3ef": {"name":"","domain":"mods","modrinth":[{"projectId":"X6JWoJ2m","versionId":"iSqW3Wsa"}],"curseforge":[{"projectId":1498600,"fileId":7940364}],"forge":[{"modId":"createsolar","version":"1.2.6-1.20.1"}]},
   "67d8a68a0e63670f5992bcc34c82a1e9b2d2a7f4": {"name":"combat_commons-0.2.0-beta-1.16.5-forge.jar","domain":"mods","curseforge":[{"projectId":557441,"fileId":3570304}],"forge":[{"modId":"combat_commons","version":"0.2.0-beta"}]},
   "67d8d46d28c4c22902fb3184613c966bdf960017": {"name":"Et Futurum-1.5.5.jar","domain":"mods","curseforge":[{"projectId":230114,"fileId":2281148}],"forge":[{"modId":"etfuturum","version":"1.5.5"}]},
   "67d90ea9857848f9e12269fe590a767a3d9cf9ff": {"name":"TFCH-1.4.6.zip","domain":"modpacks","curseforge":[{"projectId":351508,"fileId":5188924}]},
@@ -930,5 +932,6 @@
   "67ff346b6394b405b8d31ef670ab8775fd3dc8f4": {"name":"somnus-fabric-0.0.11-1.16.5.jar","domain":"mods","curseforge":[{"projectId":433538,"fileId":3218841}],"fabric":[{"modId":"somnus","version":"0.0.11-1.16.5"},{"modId":"fabric-api-base","version":"0.2.1+9354966b7d"}]},
   "67ff486e0dcce19afa49f373d7502181035bac65": {"name":"iceandfire-2.1.12-1.18.2.jar","domain":"mods","modrinth":[{"projectId":"LVnvHVBp","versionId":"kLgo7C5F"}],"curseforge":[{"projectId":264231,"fileId":4614465}],"forge":[{"modId":"iceandfire","version":"2.1.12-1.18.2"}]},
   "67ff4e157139a4a7a5b054cd82e703bb20809007": {"name":"L_Enders_Cataclysm-2.16 - 1.20.1.jar","domain":"mods","modrinth":[{"projectId":"46KJle7n","versionId":"Neq9G0ZY"}],"curseforge":[{"projectId":551586,"fileId":5852933}],"forge":[{"modId":"cataclysm","version":"2.16"}]},
-  "67ffc2c99594dc0f92d703ce2daa8de143fc25b9": {"name":"","domain":"mods"}
+  "67ffc2c99594dc0f92d703ce2daa8de143fc25b9": {"name":"","domain":"mods"},
+  "67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb": {"name":"","domain":"mods","modrinth":[{"projectId":"dzb1a5WV","versionId":"b0u9vk8C"}],"curseforge":[{"projectId":1216624,"fileId":8900055}]}
 }
